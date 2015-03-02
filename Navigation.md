@@ -1,3 +1,3 @@
 [HOME](https://github.com/mgstigler/cs3240-s15-team19/wiki)
-Team Info
-[Meeting Times](https://github.com/mgstigler/cs3240-s15-team19/wiki/Meeting-Times)
+[TEAM INFO](https://github.com/mgstigler/cs3240-s15-team19/wiki/Team-Info)
+[MEETING TIMES](https://github.com/mgstigler/cs3240-s15-team19/wiki/Meeting-Times)
